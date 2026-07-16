@@ -1,0 +1,13 @@
+# Software versions reported in the accepted manuscript.
+torch==2.1.0
+torchvision==0.16.0
+diffusers==0.21.4
+huggingface-hub==0.25.2
+accelerate==0.24.1
+numpy==1.26.4
+Pillow==10.1.0
+PyYAML==6.0.1
+pydicom==2.4.4
+mmengine==0.8.4
+mmdet==3.1.0
+# Install mmcv==2.0.0 with OpenMIM for the CUDA/PyTorch build in use.

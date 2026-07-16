@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "SAD-KT: Structure-Aware Diffusion and Knowledge-Guided Transformers"
+type: software
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - family-names: Xiong
+    given-names: Zhu
+  - family-names: Chen
+    given-names: Huating
+  - family-names: Zheng
+    given-names: Kaize
+  - family-names: Ieng
+    given-names: Chong
+  - family-names: Fu
+    given-names: Lina
+  - family-names: Lin
+    given-names: Zhijie
+  - family-names: Hong
+    given-names: Lingyun
+  - family-names: Zeng
+    given-names: Shuaidan
+  - family-names: Zhao
+    given-names: Zhenhui
+  - family-names: Zou
+    given-names: Yuntao
+  - family-names: Liang
+    given-names: Yanyan
+preferred-citation:
+  type: article
+  title: "Structure-Aware Diffusion and Knowledge-Guided Transformers: A Robust Framework for Pediatric Fracture Detection in Low-Quality X-rays"
+  authors:
+    - family-names: Xiong
+      given-names: Zhu
+    - family-names: Chen
+      given-names: Huating
+    - family-names: Zheng
+      given-names: Kaize
+    - family-names: Ieng
+      given-names: Chong
+    - family-names: Fu
+      given-names: Lina
+    - family-names: Lin
+      given-names: Zhijie
+    - family-names: Hong
+      given-names: Lingyun
+    - family-names: Zeng
+      given-names: Shuaidan
+    - family-names: Zhao
+      given-names: Zhenhui
+    - family-names: Zou
+      given-names: Yuntao
+    - family-names: Liang
+      given-names: Yanyan
+  journal: "Biomedical Signal Processing and Control"
+  year: 2026
